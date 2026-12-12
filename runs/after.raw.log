@@ -1,0 +1,134 @@
+15:18:05  FAULTS: the model hangs on its 1st call; returns fenced JSON on its 2nd classify call
+15:18:06    [worker] runtime modules 587 bytes 3 modules
+15:18:06    [worker] modules by path ./node_modules/@temporalio/ 443 KiB
+15:18:06    [worker] modules by path ./node_modules/nexus-rpc/lib/ 22.3 KiB 13 modules
+15:18:06    [worker] modules by path ./src/after/ 4.27 KiB
+15:18:06    [worker] optional modules 30 bytes [optional]
+15:18:06    [worker] ./node_modules/long/umd/index.js 49.8 KiB [built] [code generated]
+15:18:06    [worker] ./node_modules/ms/dist/index.cjs 2.07 KiB [built] [code generated]
+15:18:06    [worker] webpack 5.113.0 compiled successfully in 757 ms { sdkComponent: 'worker', taskQueue: 'support-agent' }
+15:18:07    [worker] worker[892844] polling support-agent on localhost:7244
+15:18:10  started ticket-T-1001
+started ticket-T-1002
+started ticket-T-1003
+started ticket-T-1004
+started ticket-T-1005
+started ticket-T-1006
+started ticket-T-1007
+started ticket-T-1008
+15:18:10  a duplicate webhook delivers the same 8 tickets again:
+15:18:11  ticket-T-1001 already running, not started twice
+ticket-T-1002 already running, not started twice
+ticket-T-1003 already running, not started twice
+ticket-T-1004 already running, not started twice
+ticket-T-1005 already running, not started twice
+ticket-T-1006 already running, not started twice
+ticket-T-1007 already running, not started twice
+ticket-T-1008 already running, not started twice
+15:18:14  KILL -9 worker (#1) mid-run
+15:18:16    [worker] runtime modules 587 bytes 3 modules
+15:18:16    [worker] modules by path ./node_modules/@temporalio/ 443 KiB
+15:18:16    [worker] modules by path ./node_modules/nexus-rpc/lib/ 22.3 KiB 13 modules
+15:18:16    [worker] modules by path ./src/after/ 4.27 KiB
+15:18:16    [worker] optional modules 30 bytes [optional]
+15:18:16    [worker] ./node_modules/long/umd/index.js 49.8 KiB [built] [code generated]
+15:18:16    [worker] ./node_modules/ms/dist/index.cjs 2.07 KiB [built] [code generated]
+15:18:16    [worker] webpack 5.113.0 compiled successfully in 647 ms { sdkComponent: 'worker', taskQueue: 'support-agent' }
+15:18:17    [worker] worker[893437] polling support-agent on localhost:7244
+15:18:18  KILL -9 worker (#2) mid-run
+15:18:20    [worker] runtime modules 587 bytes 3 modules
+15:18:20    [worker] modules by path ./node_modules/@temporalio/ 443 KiB
+15:18:20    [worker] modules by path ./node_modules/nexus-rpc/lib/ 22.3 KiB 13 modules
+15:18:20    [worker] modules by path ./src/after/ 4.27 KiB
+15:18:20    [worker] optional modules 30 bytes [optional]
+15:18:20    [worker] ./node_modules/long/umd/index.js 49.8 KiB [built] [code generated]
+15:18:20    [worker] ./node_modules/ms/dist/index.cjs 2.07 KiB [built] [code generated]
+15:18:20    [worker] webpack 5.113.0 compiled successfully in 750 ms { sdkComponent: 'worker', taskQueue: 'support-agent' }
+15:18:21    [worker] worker[893774] polling support-agent on localhost:7244
+15:18:22  KILL -9 worker (#3) mid-run
+15:18:24    [worker] runtime modules 587 bytes 3 modules
+15:18:24    [worker] modules by path ./node_modules/@temporalio/ 443 KiB
+15:18:24    [worker] modules by path ./node_modules/nexus-rpc/lib/ 22.3 KiB 13 modules
+15:18:24    [worker] modules by path ./src/after/ 4.27 KiB
+15:18:24    [worker] optional modules 30 bytes [optional]
+15:18:24    [worker] ./node_modules/long/umd/index.js 49.8 KiB [built] [code generated]
+15:18:24    [worker] ./node_modules/ms/dist/index.cjs 2.07 KiB [built] [code generated]
+15:18:24    [worker] webpack 5.113.0 compiled successfully in 773 ms { sdkComponent: 'worker', taskQueue: 'support-agent' }
+15:18:25    [worker] worker[894021] polling support-agent on localhost:7244
+15:18:26  KILL -9 worker (#4) mid-run
+15:18:28    [worker] runtime modules 587 bytes 3 modules
+15:18:28    [worker] modules by path ./node_modules/@temporalio/ 443 KiB
+15:18:28    [worker] modules by path ./node_modules/nexus-rpc/lib/ 22.3 KiB 13 modules
+15:18:28    [worker] modules by path ./src/after/ 4.27 KiB
+15:18:28    [worker] optional modules 30 bytes [optional]
+15:18:28    [worker] ./node_modules/long/umd/index.js 49.8 KiB [built] [code generated]
+15:18:28    [worker] ./node_modules/ms/dist/index.cjs 2.07 KiB [built] [code generated]
+15:18:28    [worker] webpack 5.113.0 compiled successfully in 734 ms { sdkComponent: 'worker', taskQueue: 'support-agent' }
+15:18:29    [worker] worker[894323] polling support-agent on localhost:7244
+15:18:30  KILL -9 worker (#5) mid-run
+15:18:32    [worker] runtime modules 587 bytes 3 modules
+15:18:32    [worker] modules by path ./node_modules/@temporalio/ 443 KiB
+15:18:32    [worker] modules by path ./node_modules/nexus-rpc/lib/ 22.3 KiB 13 modules
+15:18:32    [worker] modules by path ./src/after/ 4.27 KiB
+15:18:32    [worker] optional modules 30 bytes [optional]
+15:18:32    [worker] ./node_modules/long/umd/index.js 49.8 KiB [built] [code generated]
+15:18:32    [worker] ./node_modules/ms/dist/index.cjs 2.07 KiB [built] [code generated]
+15:18:32    [worker] webpack 5.113.0 compiled successfully in 777 ms { sdkComponent: 'worker', taskQueue: 'support-agent' }
+15:18:33    [worker] worker[894569] polling support-agent on localhost:7244
+15:18:33    [worker] on-call notified: T-1002: draft waiting for approval longer than 20 seconds
+15:18:33    [worker] on-call notified: T-1003: draft waiting for approval longer than 20 seconds
+15:18:34    [worker] on-call notified: T-1004: draft waiting for approval longer than 20 seconds
+15:18:34    [worker] on-call notified: T-1005: draft waiting for approval longer than 20 seconds
+15:18:36  all 8 tickets drafted and waiting for approval
+15:18:36  FAULT: the helpdesk API answers 429 to the next 3 sends
+15:18:37  approved T-1001
+approved T-1002
+approved T-1003
+approved T-1004
+approved T-1005
+approved T-1006
+approved T-1007
+15:18:38    [worker] 2026-12-12T15:18:38.992Z [WARN] helpdesk send failed, will retry {
+15:18:39    [worker] 2026-12-12T15:18:39.008Z [WARN] Activity failed {
+15:18:39    [worker] 2026-12-12T15:18:39.083Z [WARN] helpdesk send failed, will retry {
+15:18:39    [worker] 2026-12-12T15:18:39.084Z [WARN] Activity failed {
+15:18:39  KILL -9 worker (#6) while replies are being sent
+15:18:40  T-1008 is not approved (the support lead is out)
+15:18:40  reminder reached on-call; the lead approves T-1008
+15:18:40  approved T-1008
+15:18:42    [worker] runtime modules 587 bytes 3 modules
+15:18:42    [worker] modules by path ./node_modules/@temporalio/ 443 KiB
+15:18:42    [worker] modules by path ./node_modules/nexus-rpc/lib/ 22.3 KiB 13 modules
+15:18:42    [worker] modules by path ./src/after/ 4.27 KiB
+15:18:42    [worker] optional modules 30 bytes [optional]
+15:18:42    [worker] ./node_modules/long/umd/index.js 49.8 KiB [built] [code generated]
+15:18:42    [worker] ./node_modules/ms/dist/index.cjs 2.07 KiB [built] [code generated]
+15:18:42    [worker] webpack 5.113.0 compiled successfully in 772 ms { sdkComponent: 'worker', taskQueue: 'support-agent' }
+15:18:42    [worker] worker[895484] polling support-agent on localhost:7244
+15:18:44    [worker] 2026-12-12T15:18:44.400Z [WARN] helpdesk send failed, will retry {
+15:18:44    [worker] 2026-12-12T15:18:44.407Z [WARN] Activity failed {
+15:18:58  RESULT (what each workflow did vs what the customer received):
+ticket  | workflow   | step              | category     | replies received
+T-1001  | COMPLETED  | done              | billing      | 1
+T-1002  | COMPLETED  | done              | how_to       | 1
+T-1003  | COMPLETED  | done              | bug          | 1
+T-1004  | COMPLETED  | done              | cancellation | 1
+T-1005  | COMPLETED  | done              | bug          | 1
+T-1006  | COMPLETED  | done              | billing      | 1
+T-1007  | COMPLETED  | done              | how_to       | 1
+T-1008  | COMPLETED  | done              | account      | 1
+15:18:58  worker killed with SIGKILL 6 times during the run
+15:18:58  on-call notifications:
+{"ticketId":"T-1002","reason":"draft waiting for approval longer than 20 seconds","at":"2026-12-12T15:18:33.562Z"}
+{"ticketId":"T-1003","reason":"draft waiting for approval longer than 20 seconds","at":"2026-12-12T15:18:33.775Z"}
+{"ticketId":"T-1004","reason":"draft waiting for approval longer than 20 seconds","at":"2026-12-12T15:18:34.044Z"}
+{"ticketId":"T-1005","reason":"draft waiting for approval longer than 20 seconds","at":"2026-12-12T15:18:34.110Z"}
+15:18:58  attempts per activity, from the event history:
+T-1001  classifyTicket×2  draftReply×1  sendReply×2
+T-1002  classifyTicket×1  draftReply×1  notifyOnCall×1  sendReply×3
+T-1003  classifyTicket×1  draftReply×1  notifyOnCall×1  sendReply×2
+T-1004  classifyTicket×1  draftReply×1  notifyOnCall×1  sendReply×2
+T-1005  classifyTicket×1  draftReply×1  notifyOnCall×1  sendReply×2
+T-1006  classifyTicket×1  draftReply×2  sendReply×2
+T-1007  classifyTicket×1  draftReply×2  sendReply×2
+T-1008  classifyTicket×1  draftReply×2  sendReply×1

@@ -1,0 +1,70 @@
+15:22:43  FAULTS: the model hangs on its 1st call; returns fenced JSON on its 2nd classify call
+15:22:48  started ticket-T-1001
+started ticket-T-1002
+started ticket-T-1003
+started ticket-T-1004
+started ticket-T-1005
+started ticket-T-1006
+started ticket-T-1007
+started ticket-T-1008
+15:22:48  a duplicate webhook delivers the same 8 tickets again:
+15:22:49  ticket-T-1001 already running, not started twice
+ticket-T-1002 already running, not started twice
+ticket-T-1003 already running, not started twice
+ticket-T-1004 already running, not started twice
+ticket-T-1005 already running, not started twice
+ticket-T-1006 already running, not started twice
+ticket-T-1007 already running, not started twice
+ticket-T-1008 already running, not started twice
+15:22:52  KILL -9 worker (#1) mid-run
+15:22:56  KILL -9 worker (#2) mid-run
+15:23:00  KILL -9 worker (#3) mid-run
+15:23:04  KILL -9 worker (#4) mid-run
+15:23:08  KILL -9 worker (#5) mid-run
+15:23:15  all 8 tickets drafted and waiting for approval
+15:23:15  FAULT: the helpdesk API answers 429 to the next 3 sends
+15:23:16  approved T-1001
+approved T-1002
+approved T-1003
+approved T-1004
+approved T-1005
+approved T-1006
+approved T-1007
+15:23:17  KILL -9 worker (#6) while replies are being sent
+15:23:18  T-1008 is not approved (the support lead is out)
+15:24:22  reminder reached on-call; the lead approves T-1008
+15:24:23  approved T-1008
+15:24:26  RESULT (what each workflow did vs what the customer received):
+ticket  | workflow   | step              | category     | replies received
+T-1001  | COMPLETED  | done              | billing      | 1
+T-1002  | COMPLETED  | done              | how_to       | 1
+T-1003  | COMPLETED  | done              | bug          | 1
+T-1004  | COMPLETED  | done              | cancellation | 1
+T-1005  | COMPLETED  | done              | bug          | 1
+T-1006  | COMPLETED  | done              | billing      | 1
+T-1007  | COMPLETED  | done              | how_to       | 1
+T-1008  | COMPLETED  | done              | account      | 1
+15:24:26  worker killed with SIGKILL 6 times during the run
+15:24:26  worker log (activity retries; written straight to a file so SIGKILL loses nothing):
+worker[918951] polling support-agent on localhost:7244
+classifyTicket T-1001 attempt 1: model wrapped its JSON in a markdown fence; stripped, then validated
+worker[919677] polling support-agent on localhost:7244
+worker[919934] polling support-agent on localhost:7244
+worker[920256] polling support-agent on localhost:7244
+worker[920504] polling support-agent on localhost:7244
+worker[920741] polling support-agent on localhost:7244
+sendReply T-1001 attempt 1: Too Many Requests (retry-after: 2s), will retry
+sendReply T-1002 attempt 1: Too Many Requests (retry-after: 2s), will retry
+worker[921675] polling support-agent on localhost:7244
+sendReply T-1002 attempt 2: Too Many Requests (retry-after: 2s), will retry
+15:24:26  on-call notifications:
+{"ticketId":"T-1008","reason":"draft waiting for approval longer than 90 seconds","at":"2026-12-12T15:24:22.390Z"}
+15:24:26  attempts per activity, from the event history:
+T-1001  classifyTicket×1  draftReply×1  sendReply×2
+T-1002  classifyTicket×2  draftReply×1  sendReply×3
+T-1003  classifyTicket×1  draftReply×1  sendReply×2
+T-1004  classifyTicket×1  draftReply×1  sendReply×2
+T-1005  classifyTicket×1  draftReply×1  sendReply×2
+T-1006  classifyTicket×1  draftReply×1  sendReply×2
+T-1007  classifyTicket×1  draftReply×1  sendReply×2
+T-1008  classifyTicket×1  draftReply×1  notifyOnCall×1  sendReply×1

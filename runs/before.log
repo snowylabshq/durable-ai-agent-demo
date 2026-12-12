@@ -1,0 +1,49 @@
+15:14:53  seeded T-1001, T-1002, T-1003, T-1004, T-1005
+15:14:53  FAULTS: the model hangs on its 1st call (no answer, ever); returns fenced JSON on its 2nd classify call
+15:14:54    [cron] cron[874129] started
+15:14:55    [cron] cron[874129] T-1001 classifying
+15:14:56    [cron] cron[874129] T-1002 classifying
+15:14:57    [cron] cron[874129] T-1003 classifying
+15:14:58    [cron] cron[874129] T-1004 classifying
+15:14:59    [cron] cron[874129] T-1005 classifying
+15:14:59    [cron] cron[874129] T-1002 awaiting_approval (category=account)
+15:14:59  KILL -9 the cron process (a deploy, an OOM kill, a node restart)
+15:14:59  state at the moment of the kill:
+ticket  | status in DB       | category     | replies received
+T-1001  | classifying        | -            | 0
+T-1002  | awaiting_approval  | account      | 0
+T-1003  | classifying        | -            | 0
+T-1004  | classifying        | -            | 0
+T-1005  | classifying        | -            | 0
+15:15:00  restart the cron process; three new tickets arrive
+15:15:00    [cron] cron[874516] started
+15:15:00  seeded T-1006, T-1007, T-1008
+15:15:01    [cron] cron[874516] T-1006 classifying
+15:15:02    [cron] cron[874516] T-1007 classifying
+15:15:03    [cron] cron[874516] T-1008 classifying
+15:15:04    [cron] cron[874516] T-1006 awaiting_approval (category=billing)
+15:15:05    [cron] cron[874516] T-1007 awaiting_approval (category=how_to)
+15:15:06    [cron] cron[874516] T-1008 awaiting_approval (category=account)
+15:15:06  FAULT: the helpdesk API answers 429 to the next send
+15:15:06  approved T-1002
+approved T-1006
+15:15:07    [cron] cron[874516] T-1002 send failed: Too Many Requests (retry-after: 2s)
+15:15:08    [cron] cron[874516] T-1006 reply sent
+15:15:08  restart the cron process on a slow CRM day (lookup takes 1.5s, the tick is 1s)
+15:15:08    [cron] cron[875049] started
+15:15:10  approved T-1007
+15:15:12    [cron] cron[875049] T-1007 reply sent
+15:15:13    [cron] cron[875049] T-1007 reply sent
+15:15:15  T-1008 is never approved (the support lead is out)
+15:15:15  wait 60s: does anything notice the stuck tickets?
+15:16:15  RESULT (status in the DB vs what the customer received):
+ticket  | status in DB       | category     | replies received
+T-1001  | classifying        | -            | 0
+T-1002  | done               | account      | 0
+T-1003  | classifying        | -            | 0
+T-1004  | classifying        | -            | 0
+T-1005  | classifying        | -            | 0
+T-1006  | done               | billing      | 1
+T-1007  | done               | how_to       | 2
+T-1008  | awaiting_approval  | account      | 0
+15:16:15  on-call notifications: none (the before version has no alerting)
