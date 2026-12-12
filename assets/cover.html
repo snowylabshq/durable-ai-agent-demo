@@ -1,0 +1,35 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&family=JetBrains+Mono:wght@400;500&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:2000px;height:1500px;background:#fff;background-image:radial-gradient(#e3e3ec 1.6px,transparent 1.6px);background-size:48px 48px;font-family:'Inter Tight',sans-serif;color:#000;position:relative}
+.k{position:absolute;left:120px;top:108px;display:flex;align-items:center;gap:22px;font-family:'JetBrains Mono',monospace;font-size:30px;letter-spacing:.14em;color:#3d3d4d}
+.dot{width:26px;height:26px;border-radius:50%;background:#00d892}
+.tag{position:absolute;right:120px;top:94px;font-family:'JetBrains Mono',monospace;font-size:26px;letter-spacing:.1em;background:#fff3b0;border:2px solid #000;border-radius:6px;padding:12px 18px}
+h1{position:absolute;left:116px;top:196px;font-size:96px;font-weight:500;letter-spacing:-.035em;line-height:1.04;width:1700px}
+.card{position:absolute;top:540px;width:770px;height:640px;border-radius:8px;padding:52px 48px}
+.b{left:116px;background:#fde3f6}.a{left:1114px;background:#c8f6f9}
+.lab{font-family:'JetBrains Mono',monospace;font-size:28px;letter-spacing:.12em;color:#3d3d4d}
+.sub{font-size:40px;margin-top:14px}
+.big{font-size:180px;font-weight:500;letter-spacing:-.04em;line-height:1;margin-top:64px}
+.cap{font-size:40px;color:#3d3d4d;margin-top:22px;line-height:1.25}
+.arrow{position:absolute;top:850px;left:904px;width:176px;height:3px;background:#000}
+.arrow:after{content:"";position:absolute;right:-2px;top:-11px;border-left:22px solid #000;border-top:12px solid transparent;border-bottom:12px solid transparent}
+.chips{position:absolute;left:120px;top:1300px;display:flex;gap:20px}
+.chip{font-family:'JetBrains Mono',monospace;font-size:27px;letter-spacing:.06em;padding:16px 24px;border-radius:6px}
+.logo{position:absolute;right:120px;top:1290px;height:84px}
+.pipe{position:absolute;left:48px;right:48px;bottom:56px;display:flex;align-items:center}
+.box{flex:1;height:66px;border:3px solid #000;border-radius:8px;background:#fff;font-family:'JetBrains Mono',monospace;font-size:22px;display:flex;align-items:center;justify-content:center;position:relative}
+.ln{width:30px;height:3px;background:#000}
+.box.x{border-color:#8a1f4c;color:#8a1f4c}
+.ok:after{content:"";position:absolute;right:-14px;top:-14px;width:28px;height:28px;border-radius:50%;background:#00d892}
+</style></head><body>
+<div class="k"><span class="dot"></span>SAMPLE REPORT · FAILURE-MODE REVIEW</div>
+<div class="tag">SAMPLE · SNOWY LABS DEMO SYSTEM</div>
+<h1>An AI support agent, reviewed: every way it fails quietly</h1>
+<div class="card b"><div class="lab">BEFORE · CRON + STATUS FLAGS</div><div class="sub">Same faults injected</div><div class="big">1 of 8</div><div class="cap">tickets came out right</div><div class="pipe"><div class="box">classify</div><div class="ln"></div><div class="box x">✕ stuck</div><div class="ln"></div><div class="box">approve</div><div class="ln"></div><div class="box x">sent ×2</div></div></div>
+<div class="arrow"></div>
+<div class="card a"><div class="lab">AFTER · ON TEMPORAL</div><div class="sub">Same faults + worker killed 6×</div><div class="big">8 of 8</div><div class="cap">tickets answered exactly once</div><div class="pipe"><div class="box ok">classify</div><div class="ln"></div><div class="box ok">draft</div><div class="ln"></div><div class="box ok">approve</div><div class="ln"></div><div class="box ok">send</div></div></div>
+<div class="chips"><span class="chip" style="background:#c1dff9">8 FAILURE MODES RANKED</span><span class="chip" style="background:#bdbbff">FIX PLAN · QUOTE · READOUT</span></div>
+<img class="logo" src="lockup.svg">
+</body></html>
