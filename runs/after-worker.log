@@ -19,13 +19,13 @@ sendReply T-1001 attempt 1: Too Many Requests (retry-after: 2s), will retry
   workflowRunId: '3dda59f7-eaaf-4976-9f2c-6b52dbab7538',
   workflowType: 'supportTicketWorkflow',
   error: HttpError: Too Many Requests (retry-after: 2s)
-      at sendReply (/home/kilua/Desktop/snowy-labs-demo/src/shared/mock-helpdesk.ts:30:40)
-      at async sendReply (/home/kilua/Desktop/snowy-labs-demo/src/after/activities.ts:47:12)
-      at async Activity.execute (/home/kilua/Desktop/snowy-labs-demo/node_modules/@temporalio/worker/src/activity.ts:150:14)
-      at async NativeConnection.withAbortSignal (/home/kilua/Desktop/snowy-labs-demo/node_modules/@temporalio/worker/src/connection.ts:218:12)
-      at async Client.withAbortSignal (/home/kilua/Desktop/snowy-labs-demo/node_modules/@temporalio/client/src/base-client.ts:126:12)
-      at async <anonymous> (/home/kilua/Desktop/snowy-labs-demo/node_modules/@temporalio/worker/src/activity.ts:210:24)
-      at async <anonymous> (/home/kilua/Desktop/snowy-labs-demo/node_modules/@temporalio/worker/src/worker.ts:1321:24) {
+      at sendReply (<repo>/src/shared/mock-helpdesk.ts:30:40)
+      at async sendReply (<repo>/src/after/activities.ts:47:12)
+      at async Activity.execute (<repo>/node_modules/@temporalio/worker/src/activity.ts:150:14)
+      at async NativeConnection.withAbortSignal (<repo>/node_modules/@temporalio/worker/src/connection.ts:218:12)
+      at async Client.withAbortSignal (<repo>/node_modules/@temporalio/client/src/base-client.ts:126:12)
+      at async <anonymous> (<repo>/node_modules/@temporalio/worker/src/activity.ts:210:24)
+      at async <anonymous> (<repo>/node_modules/@temporalio/worker/src/worker.ts:1321:24) {
     status: 429
   },
   durationMs: 1703
@@ -44,13 +44,13 @@ sendReply T-1002 attempt 1: Too Many Requests (retry-after: 2s), will retry
   workflowRunId: '02001b3c-cb93-4c0b-a5e9-7ba6047f6201',
   workflowType: 'supportTicketWorkflow',
   error: HttpError: Too Many Requests (retry-after: 2s)
-      at sendReply (/home/kilua/Desktop/snowy-labs-demo/src/shared/mock-helpdesk.ts:30:40)
-      at async sendReply (/home/kilua/Desktop/snowy-labs-demo/src/after/activities.ts:47:12)
-      at async Activity.execute (/home/kilua/Desktop/snowy-labs-demo/node_modules/@temporalio/worker/src/activity.ts:150:14)
-      at async NativeConnection.withAbortSignal (/home/kilua/Desktop/snowy-labs-demo/node_modules/@temporalio/worker/src/connection.ts:218:12)
-      at async Client.withAbortSignal (/home/kilua/Desktop/snowy-labs-demo/node_modules/@temporalio/client/src/base-client.ts:126:12)
-      at async <anonymous> (/home/kilua/Desktop/snowy-labs-demo/node_modules/@temporalio/worker/src/activity.ts:210:24)
-      at async <anonymous> (/home/kilua/Desktop/snowy-labs-demo/node_modules/@temporalio/worker/src/worker.ts:1321:24) {
+      at sendReply (<repo>/src/shared/mock-helpdesk.ts:30:40)
+      at async sendReply (<repo>/src/after/activities.ts:47:12)
+      at async Activity.execute (<repo>/node_modules/@temporalio/worker/src/activity.ts:150:14)
+      at async NativeConnection.withAbortSignal (<repo>/node_modules/@temporalio/worker/src/connection.ts:218:12)
+      at async Client.withAbortSignal (<repo>/node_modules/@temporalio/client/src/base-client.ts:126:12)
+      at async <anonymous> (<repo>/node_modules/@temporalio/worker/src/activity.ts:210:24)
+      at async <anonymous> (<repo>/node_modules/@temporalio/worker/src/worker.ts:1321:24) {
     status: 429
   },
   durationMs: 1715
@@ -70,16 +70,16 @@ sendReply T-1002 attempt 2: Too Many Requests (retry-after: 2s), will retry
   workflowRunId: '02001b3c-cb93-4c0b-a5e9-7ba6047f6201',
   workflowType: 'supportTicketWorkflow',
   error: HttpError: Too Many Requests (retry-after: 2s)
-      at sendReply (/home/kilua/Desktop/snowy-labs-demo/src/shared/mock-helpdesk.ts:30:40)
+      at sendReply (<repo>/src/shared/mock-helpdesk.ts:30:40)
       at runNextTicks (node:internal/process/task_queues:65:5)
       at listOnTimeout (node:internal/timers:644:9)
       at process.processTimers (node:internal/timers:618:7)
-      at async sendReply (/home/kilua/Desktop/snowy-labs-demo/src/after/activities.ts:47:12)
-      at async Activity.execute (/home/kilua/Desktop/snowy-labs-demo/node_modules/@temporalio/worker/src/activity.ts:150:14)
-      at async NativeConnection.withAbortSignal (/home/kilua/Desktop/snowy-labs-demo/node_modules/@temporalio/worker/src/connection.ts:218:12)
-      at async Client.withAbortSignal (/home/kilua/Desktop/snowy-labs-demo/node_modules/@temporalio/client/src/base-client.ts:126:12)
-      at async <anonymous> (/home/kilua/Desktop/snowy-labs-demo/node_modules/@temporalio/worker/src/activity.ts:210:24)
-      at async <anonymous> (/home/kilua/Desktop/snowy-labs-demo/node_modules/@temporalio/worker/src/worker.ts:1321:24) {
+      at async sendReply (<repo>/src/after/activities.ts:47:12)
+      at async Activity.execute (<repo>/node_modules/@temporalio/worker/src/activity.ts:150:14)
+      at async NativeConnection.withAbortSignal (<repo>/node_modules/@temporalio/worker/src/connection.ts:218:12)
+      at async Client.withAbortSignal (<repo>/node_modules/@temporalio/client/src/base-client.ts:126:12)
+      at async <anonymous> (<repo>/node_modules/@temporalio/worker/src/activity.ts:210:24)
+      at async <anonymous> (<repo>/node_modules/@temporalio/worker/src/worker.ts:1321:24) {
     status: 429
   },
   durationMs: 1703
