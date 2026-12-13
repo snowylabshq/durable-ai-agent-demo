@@ -41,6 +41,6 @@ Set them by hand with `npx tsx src/shared/faults.ts llm_hang=1 helpdesk_429=3`.
 The faults were injected on purpose, one of each. The runs show what each failure does, not how often it happens.
 
 ## Who built this
-[Snowy Labs](https://snowylabshq.com/?utm_source=github&utm_medium=repo&utm_campaign=demo) builds AI agents and backend workflows that don't break in production, on Temporal. If your agent fails in the ways this demo shows, tell us what breaks: [book a 30-minute call](https://cal.com/snowylabs/intro?utm_source=github&utm_medium=repo&utm_campaign=demo).
+[Snowy Labs](https://snowylabshq.com/?utm_source=github&utm_medium=repo&utm_campaign=demo) builds AI agents and backend workflows on Temporal that are built to recover from production failures. If your agent fails in the ways this demo shows, tell us what breaks: [book a 30-minute call](https://cal.com/snowylabs/intro?utm_source=github&utm_medium=repo&utm_campaign=demo).
 
 MIT licensed. See [LICENSE](LICENSE).
